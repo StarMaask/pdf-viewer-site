@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — PDF Просмотрщик</title>
+  <style>
+    :root { --bg:#f6f7f9; --card:#fff; --text:#14171f; --muted:#555e6e; --border:#e3e7ee; --accent:#364fc7; --soft:#eef2ff; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#111318; --card:#191c24; --text:#eef1f6; --muted:#9aa3b2; --border:#282d39; --accent:#748ffc; --soft:rgba(116,143,252,.14); } }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:820px; margin:0 auto; padding:28px 18px 56px; }
+    header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:24px; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; }
+    h1 { font-size:24px; margin-bottom:8px; line-height:1.3; }
+    .meta { font-size:13.5px; color:var(--muted); margin-bottom:20px; }
+    h2 { font-size:17.5px; margin:22px 0 8px; }
+    p, li { color:var(--muted); font-size:15px; margin-bottom:8px; }
+    ul { padding-left:20px; }
+    .box { background:var(--soft); border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .box p { color:var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./index.html">← PDF Просмотрщик</a>
+      <a href="./terms.html">Условия использования</a>
+    </header>
+    <article>
+      <h1>Политика конфиденциальности приложения «PDF Просмотрщик»</h1>
+      <div class="meta">Пакет: <code>com.aistudio.pdfviewer.expert</code> · Обновлено: 18 декабря 2026 г.</div>
+      <p>Настоящая Политика описывает порядок обработки данных мобильным приложением <strong>«PDF Просмотрщик»</strong>.</p>
+      <h2>1. Локальное хранение данных</h2>
+      <p>Все открываемые файлы (PDF, EPUB, FB2, офисные документы и сканы), закладки, аннотации и настройки хранятся и обрабатываются локально на вашем устройстве. Разработчик не собирает и не хранит содержимое вашей библиотеки на собственных серверах.</p>
+      <h2>2. Синхронизация через Google Drive</h2>
+      <p>По желанию пользователя в настройках можно подключить синхронизацию через Google Аккаунт. Приложение запрашивает только:</p>
+      <ul>
+        <li><strong>Email аккаунта Google</strong> — для отображения подключённого аккаунта в настройках.</li>
+        <li><strong>Доступ Google Drive AppData</strong> (<code>https://www.googleapis.com/auth/drive.appdata</code>) — доступ исключительно к скрытой служебной папке приложения (<code>appDataFolder</code>) для сохранения файла резервной копии <code>pdfviewer_backup.json</code> (закладки, аннотации, история недавних документов и настройки). Приложение не имеет доступа к другим файлам и папкам на вашем Google Диске.</li>
+      </ul>
+      <div class="box">
+        <p><strong>Google API Services User Data Policy (Limited Use):</strong> Использование и передача данных, полученных через Google API, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, включая требования Limited Use. Данные Google не продаются, не передаются третьим лицам, не используются для рекламы и не применяются для обучения моделей ИИ/ML.</p>
+        <p><em>English:</em> PDF Просмотрщик's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. The <code>drive.appdata</code> scope is used strictly to back up and restore the user's bookmarks, annotations, and settings inside the private appDataFolder and is never sold, shared for advertising, or used to train AI/ML models.</p>
+      </div>
+      <h2>3. Разрешения устройства и ИИ-функции</h2>
+      <ul>
+        <li><strong>Камера</strong> — используется только при запуске сканера документов.</li>
+        <li><strong>Микрофон</strong> — используется только для голосовых команд навигации.</li>
+        <li><strong>Уведомления</strong> — для управления фоновым голосовым чтением (TTS).</li>
+        <li><strong>OCR, перевод и ИИ-инструменты</strong> — при ручном запуске пользователем передаётся только выбранная страница или фрагмент текста строго для выполнения конкретного запроса.</li>
+      </ul>
+      <h2>4. Отзыв доступа и удаление данных</h2>
+      <p>Вы можете отключить синхронизацию в настройках приложения или отозвать доступ на странице <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Скрытый файл резервной копии можно удалить в настройках Google Диска («Управление приложениями»).</p>
+      <h2>5. Контакты разработчика</h2>
+      <p>По вопросам конфиденциальности и удаления данных: <a href="mailto:m241185m@gmail.com">m241185m@gmail.com</a>.</p>
+    </article>
+  </div>
+</body>
+</html>
